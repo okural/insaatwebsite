@@ -1,0 +1,41 @@
+---
+import '../styles/global.css';
+
+interface Props {
+	title: string;
+	description?: string;
+}
+
+const { title, description = "Modern ve Güvenilir İnşaat Çözümleri" } = Astro.props;
+---
+
+<!doctype html>
+<html lang="tr">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="description" content={description} />
+		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="generator" content={Astro.generator} />
+		<title>{title} | Alperen İnşaat</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+	</head>
+	<body class="flex flex-col min-h-screen">
+		<slot />
+	</body>
+</html>
+
+<style is:global>
+    :root {
+        --font-sans: 'Inter', system-ui, sans-serif;
+        --font-display: 'Outfit', sans-serif;
+    }
+    h1, h2, h3, h4, .font-display {
+        font-family: var(--font-display);
+    }
+    body {
+        font-family: var(--font-sans);
+    }
+</style>

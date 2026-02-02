@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #1e293b;
+  --color-navy-dark: #0f172a;
+  --color-accent: #facc15;
+  --color-accent-dark: #eab308;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-slate-900 font-sans;
+  }
+}

@@ -1,0 +1,105 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+
+const services = [
+  {
+    title: "Konut İnşaatı",
+    description: "Modern rezidanslar, toplu konutlar ve lüks villalar tasarlayıp inşa ediyoruz.",
+    icon: "🏠"
+  },
+  {
+    title: "Ticari Projeler",
+    description: "İş merkezleri, ofisler ve alışveriş merkezleri için yenilikçi çözümler sunuyoruz.",
+    icon: "🏢"
+  },
+  {
+    title: "Endüstriyel Yapılar",
+    description: "Fabrikalar, lojistik depoları ve sanayi tesisleri kurulumunda uzmanız.",
+    icon: "🏭"
+  },
+  {
+    title: "Restorasyon",
+    description: "Tarihi eserleri aslına uygun şekilde modernize ederek geleceğe taşıyoruz.",
+    icon: "🏗️"
+  }
+];
+---
+
+<Layout title="Hizmetler & İletişim">
+  <Navbar />
+  
+  <main>
+    <section class="bg-navy py-16 text-white text-center">
+        <h1 class="text-4xl font-bold font-display">Hizmetler & İletişim</h1>
+        <p class="text-slate-300 mt-2">Uzmanlık Alanlarımız ve Bize Ulaşın</p>
+    </section>
+
+    <!-- Services Section -->
+    <section class="py-20 bg-white">
+      <div class="container mx-auto px-4">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-20">
+          {services.map(service => (
+            <div class="p-8 border border-slate-100 rounded-xl hover:shadow-lg transition-shadow bg-slate-50">
+              <div class="text-4xl mb-4">{service.icon}</div>
+              <h3 class="text-xl font-bold text-navy mb-4">{service.title}</h3>
+              <p class="text-slate-600 text-sm">{service.description}</p>
+            </div>
+          ))}
+        </div>
+
+        <!-- Contact Form Section -->
+        <div class="max-w-5xl mx-auto bg-slate-900 rounded-3xl overflow-hidden shadow-2xl flex flex-col md:flex-row">
+          <!-- Contact Details -->
+          <div class="md:w-1/3 bg-accent p-10 text-navy">
+             <h2 class="text-3xl font-bold mb-8">İletişime Geçin</h2>
+             <div class="space-y-6">
+                <div>
+                    <p class="font-bold uppercase text-xs tracking-widest opacity-60">Adres</p>
+                    <p class="font-medium">Merkez Mah. İnşaat Cd. No:45 Ataşehir, İstanbul</p>
+                </div>
+                <div>
+                    <p class="font-bold uppercase text-xs tracking-widest opacity-60">Telefon</p>
+                    <p class="font-medium">+90 (212) 555 00 00</p>
+                </div>
+                <div>
+                    <p class="font-bold uppercase text-xs tracking-widest opacity-60">Email</p>
+                    <p class="font-medium">info@ozgurinsaat.com.tr</p>
+                </div>
+             </div>
+          </div>
+
+          <!-- Form -->
+          <div class="md:w-2/3 p-10 text-white">
+            <form name="contact" method="POST" data-netlify="true" class="space-y-6">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="flex flex-col">
+                  <label for="name" class="text-sm mb-2 opacity-80">Ad Soyad</label>
+                  <input type="text" name="name" id="name" required class="bg-slate-800 border border-slate-700 rounded-lg p-3 focus:outline-none focus:border-accent" />
+                </div>
+                <div class="flex flex-col">
+                  <label for="email" class="text-sm mb-2 opacity-80">E-mail</label>
+                  <input type="email" name="email" id="email" required class="bg-slate-800 border border-slate-700 rounded-lg p-3 focus:outline-none focus:border-accent" />
+                </div>
+              </div>
+              <div class="flex flex-col">
+                  <label for="subject" class="text-sm mb-2 opacity-80">Konu</label>
+                  <input type="text" name="subject" id="subject" class="bg-slate-800 border border-slate-700 rounded-lg p-3 focus:outline-none focus:border-accent" />
+              </div>
+              <div class="flex flex-col">
+                  <label for="message" class="text-sm mb-2 opacity-80">Mesajınız</label>
+                  <textarea name="message" id="message" rows="4" required class="bg-slate-800 border border-slate-700 rounded-lg p-3 focus:outline-none focus:border-accent"></textarea>
+              </div>
+              <button type="submit" class="w-full bg-accent hover:bg-accent-dark text-navy font-bold py-4 rounded-lg transition-colors">
+                Gönder
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>

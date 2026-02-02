@@ -1,0 +1,68 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+
+const allProjects = [
+  {
+    title: "Gökdelen Rezidans",
+    category: "Konut",
+    image: "/images/luxury_residence_1770058316852.png",
+    status: "Tamamlandı"
+  },
+  {
+    title: "Aurora İş Merkezi",
+    category: "Ticari",
+    image: "/images/business_center_1770058330084.png",
+    status: "Devam Ediyor"
+  },
+  {
+    title: "Lojistik Üs Alanı",
+    category: "Endüstriyel",
+    image: "/images/industrial_facility_1770058344842.png",
+    status: "Tamamlandı"
+  },
+  {
+    title: "Panoramik Evler",
+    category: "Konut",
+    image: "/images/luxury_residence_1770058316852.png",
+    status: "Devam Ediyor"
+  },
+  {
+    title: "Teknoloji Vadisi Ofisleri",
+    category: "Ticari",
+    image: "/images/business_center_1770058330084.png",
+    status: "Tamamlandı"
+  },
+  {
+    title: "Akıllı Depolama Tesisi",
+    category: "Endüstriyel",
+    image: "/images/industrial_facility_1770058344842.png",
+    status: "Devam Ediyor"
+  }
+];
+---
+
+<Layout title="Projelerimiz">
+  <Navbar />
+  
+  <main>
+    <section class="bg-navy py-16 text-white text-center">
+        <h1 class="text-4xl font-bold font-display">Projelerimiz</h1>
+        <p class="text-slate-300 mt-2">Dün Bitirdiğimiz, Bugün Sürdürdüğümüz İşlerimiz</p>
+    </section>
+
+    <section class="py-20">
+      <div class="container mx-auto px-4">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          {allProjects.map(project => (
+            <ProjectCard {...project} />
+          ))}
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>

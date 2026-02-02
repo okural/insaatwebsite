@@ -1,0 +1,67 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="Hakkımızda">
+  <Navbar />
+  
+  <main>
+    <section class="bg-navy py-16 text-white text-center">
+        <h1 class="text-4xl font-bold font-display">Kurumsal</h1>
+        <p class="text-slate-300 mt-2">Geçmişten Geleceğe Güven İnşa Ediyoruz</p>
+    </section>
+
+    <section class="py-20">
+      <div class="container mx-auto px-4">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+          <div>
+            <img src="/images/construction_hero_1770058304636.png" alt="Ekibimiz" class="rounded-xl shadow-2xl" />
+          </div>
+          <div>
+            <h2 class="text-3xl font-bold text-navy mb-6">Tarihçemiz</h2>
+            <p class="text-slate-600 mb-4 text-lg leading-relaxed">
+              Alperen İnşaat, 1998 yılında İstanbul'da küçük bir aile şirketi olarak kuruldu. Çeyrek asrı aşan tecrübemizle, bugün Türkiye'nin dört bir yanında imza attığımız dev projelerle sektörün öncüleri arasında yer alıyoruz.
+            </p>
+            <p class="text-slate-600 mb-8 text-lg leading-relaxed">
+              Her zaman "İnsan için, yaşam için" felsefesiyle hareket ederek, sadece binalar değil, içinde mutlu anıların birikeceği huzurlu yuvalar ve verimli iş alanları inşa ettik.
+            </p>
+            
+            <div class="grid grid-cols-2 gap-8 pt-8 border-t border-slate-100">
+              <div>
+                <h3 class="text-4xl font-bold text-accent mb-1">25+</h3>
+                <p class="text-slate-500 font-medium">Yıllık Tecrübe</p>
+              </div>
+              <div>
+                <h3 class="text-4xl font-bold text-accent mb-1">500+</h3>
+                <p class="text-slate-500 font-medium">Biten Proje</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 bg-slate-900 text-white">
+      <div class="container mx-auto px-4">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+          <div class="p-10 border border-slate-700 rounded-2xl">
+            <h3 class="text-2xl font-bold text-accent mb-4">Vizyonumuz</h3>
+            <p class="text-slate-300 leading-relaxed">
+              Modern mimariyi, en son mühendislik teknolojileriyle birleştirerek uluslararası standartlarda, sürdürülebilir ve doğayla uyumlu yaşam alanları tasarlayan lider bir dünya markası olmak.
+            </p>
+          </div>
+          <div class="p-10 border border-slate-700 rounded-2xl">
+            <h3 class="text-2xl font-bold text-accent mb-4">Misyonumuz</h3>
+            <p class="text-slate-300 leading-relaxed">
+              Müşterilerimize güvenli, konforlu ve estetik değeri yüksek yapılar sunmak; çevreye ve topluma karşı sorumlu, çalışanlarıyla birlikte sürekli gelişen ve dürüstlükten asla ödün vermeyen bir iş ortağı olmak.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>

@@ -1,0 +1,43 @@
+---
+const currentYear = new Date().getFullYear();
+---
+
+<footer class="bg-slate-900 text-slate-300 py-12 mt-auto">
+  <div class="container mx-auto px-4">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+      <!-- Brand -->
+      <div class="space-y-4">
+        <a href="/" class="text-2xl font-bold font-display text-white">
+          <span class="text-accent">Alperen</span> İnşaat
+        </a>
+        <p class="text-sm leading-relaxed">
+          1998'den beri modern mimariyi ve güvenli yapıları bir araya getirerek yarının yaşam alanlarını bugünden inşa ediyoruz.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <h3 class="text-white font-bold mb-4 font-display">Hızlı Linkler</h3>
+        <ul class="space-y-2 text-sm">
+          <li><a href="/hakkimizda" class="hover:text-accent transition-colors">Hakkımızda</a></li>
+          <li><a href="/projelerimiz" class="hover:text-accent transition-colors">Projelerimiz</a></li>
+          <li><a href="/hizmetler-ve-iletisim" class="hover:text-accent transition-colors">Hizmetler</a></li>
+          <li><a href="/hizmetler-ve-iletisim" class="hover:text-accent transition-colors">İletişim</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="space-y-2 text-sm">
+        <h3 class="text-white font-bold mb-4 font-display">İletişim</h3>
+        <p>Merkez Mah. İnşaat Cd. No:45</p>
+        <p>Ataşehir, İstanbul</p>
+        <p class="pt-2">T: +90 (212) 555 00 00</p>
+        <p>E: info@alpereninsaat.com.tr</p>
+      </div>
+    </div>
+    
+    <div class="border-t border-slate-800 mt-12 pt-8 text-center text-xs">
+      <p>&copy; {currentYear} Alperen İnşaat. Tüm Hakları Saklıdır.</p>
+    </div>
+  </div>
+</footer>
